@@ -3,25 +3,25 @@
 **State of Washington**  
 **Rev. 1350000**
 
-This Lease Agreement (this "Agreement") is made this April 08, 2026, by and between THEO VASKEVITCH ("Landlord") and JESSICA SODANO ("Tenant"). Each Landlord and Tenant may be referred to individually as a "Party" and collectively as the "Parties."
+This Lease Agreement (this "Agreement") is made this April 08, 2026, by and between THEO VASKEVITCH ("Landlord") and JESSICA SODANO ("Tenant"). Each Landlord and Tenant may be referred to individually as a "Party" and collectively as the "Parties." This Agreement creates a residential landlord-tenant relationship subject to all protections and rights under Washington state law.
 
 ## 1. Premises
 The premises leased is a house located at 9615 13th ave nw, Seattle, WA 98117 (the "Premises"). The Premises includes the following storage spaces: Garage. The Premises is fully furnished.
 
 ## 2. Agreement to Lease
-Landlord agrees to lease to Tenant and Tenant agrees to lease from Landlord, according to the terms and conditions set forth herein, the Premises.
+Landlord agrees to lease to Tenant and Tenant agrees to lease from Landlord, according to the terms and conditions set forth herein, the Premises. This Agreement creates a residential landlord-tenant relationship governed by Washington state law. Tenant has the right to exclusive possession and quiet enjoyment of the Premises as their residence during the Term.
 
 ## 3. Term
-This Agreement will be for a term beginning on May 18, 2026, and run for a period of 6 months. Upon completion of the six month term it shall continue on a month to month basis until either Landlord or Tenant terminates this Agreement by providing the other Party with proper written notice of termination (the "Term"). This notice may be given by email.
+This Agreement will be for a term beginning on May 18, 2026, and run for a period of 6 months. Upon completion of the six month term it shall continue on a month to month basis until either Landlord or Tenant terminates this Agreement by providing the other Party with proper written notice of termination as required by Washington state law (the "Term"). Such notice must be delivered by certified mail or personal service, with email as secondary confirmation only.
 
 ## 4. Rent
-Tenant will pay Landlord a monthly rent of $0.00 for the Term.
+Tenant will pay Landlord a monthly rent of $0.00 for the Term. This constitutes a residential tenancy agreement with full tenant rights under Washington state law. The zero-dollar rent is agreed consideration for this residential lease, and Tenant shall have all rights, protections, and remedies available under the Washington Residential Landlord-Tenant Act.
 
 ## 6. Utilities
 Landlord is responsible for payment of all utility and other services for the Premises. Tenant shall notify Landlord promptly in the event that any issue arises related to the Utilities around payment, continuation of service, or any other similar event.
 
 ## 7. Landlord's Failure to Give Possession
-In the event Landlord is unable to give possession of the Premises to Tenant on the start date of the Term, Landlord will not be subject to any liability for such failure, the validity of this Agreement will not be affected, and the Term will not be extended. Tenant will not be liable for rent until Landlord gives possession of the Premises to Tenant. Notwithstanding anything to the contrary, if Landlord does not deliver possession of the Premises within asap days of the Start Date, Tenant may cancel this Agreement upon notice to Landlord and Landlord shall, within no payments to return. business days, return all monies paid by Tenant to Landlord.
+In the event Landlord is unable to give possession of the Premises to Tenant on the start date of the Term, Landlord will not be subject to any liability for such failure, the validity of this Agreement will not be affected, and the Term will not be extended. Tenant will not be liable for rent until Landlord gives possession of the Premises to Tenant. Notwithstanding anything to the contrary, if Landlord does not deliver possession of the Premises within 10 days of the Start Date, Tenant may cancel this Agreement upon notice to Landlord and Landlord shall, within 5 business days, return all monies paid by Tenant to Landlord.
 
 ## 8. Use of Premises
 The Premises will be occupied only by Tenant and Tenant's immediate family and used only for residential purposes. Tenant will not engage in any objectionable conduct, including behavior which will make the Premises less fit to live in, will cause dangerous, hazardous or unsanitary conditions or will interfere with the rights of others to enjoy their property. Tenant will be liable for any damage occurring to the Premises and any damage to or loss of the contents thereof which is done by Tenant or Tenant's guests or invitees. Tenant shall not host gatherings on premises that exceed 5 people without permission from Landlord.
@@ -45,7 +45,7 @@ Tenant will not make any alteration, addition or improvement to the Premises wit
 Smoking of any kind is strictly prohibited on any part of the Premises. This prohibition applies to Tenant and any visitors, guests or other occupants on the Premises.
 
 ## 20. Pets
-Tenant is not allowed to have or keep any pets, even temporarily, on any part of the Premises, except for the following: one cat. The unauthorized presence of any pet will subject Tenant to penalties, damages, deductions and/or termination of this Agreement. Properly trained service animals that provide assistance to individuals with disabilities may be permitted on the Premises with the prior written consent of Landlord, which shall not be unreasonably withheld. Tenant will be responsible for the costs of de-fleaing, deodorizing and/or shampooing all or any portion of the Premises if a pet has been on the Premises at any time during the Term (whether with or without written consent of Landlord).
+Tenant is allowed to keep one cat on the Premises. No other pets are permitted without written consent from Landlord. The unauthorized presence of any additional pet will subject Tenant to penalties, damages, deductions and/or termination of this Agreement. Service animals that provide assistance to individuals with disabilities are permitted in accordance with federal and state fair housing laws. Tenant will be responsible for the costs of de-fleaing, deodorizing and/or shampooing all or any portion of the Premises if additional pets have been on the Premises at any time during the Term without written consent of Landlord.
 
 ## 21. Fire and Casualty
 If the Premises are damaged by fire or other serious disaster or accident and the Premises becomes uninhabitable as a result, Tenant may immediately vacate the Premises and terminate this Agreement upon notice to Landlord. Tenant will be responsible for any unpaid rent or will receive any prepaid rent up to the day of such fire, disaster or accident. If the Premises are only partially damaged and inhabitable, Landlord may make full repairs and will do so within a prompt and reasonable amount of time. At the discretion of Landlord, the rent may be reduced while the repairs are being made.
@@ -54,46 +54,46 @@ If the Premises are damaged by fire or other serious disaster or accident and th
 Landlord is not responsible or liable for any loss, claim, damage or expense as a result of any accident, injury or damage to any person or property occurring anywhere on the Premises, unless resulting from the negligence or willful misconduct of Landlord.
 
 ## 23. Renter's Insurance
-Tenant is required to obtain, and maintain at all times during the Term, a renter's insurance policy with a minimum of $1,500,000.00 personal liability coverage. Tenant will name Landlord as an interested party or additional insured. Tenant will provide Landlord with a certificate or proof of insurance upon request.
+Tenant is required to obtain, and maintain at all times during the Term, a renter's insurance policy with a minimum of $300,000.00 personal liability coverage. Tenant will name Landlord as an interested party. Tenant will provide Landlord with a certificate or proof of insurance upon request.
 
 ## 24. Assignment and Subletting
 Tenant will not assign this Agreement as to any portion or all of the Premises or make or permit any total or partial sublease or other transfer of any portion or all of the Premises.
 
-## 25. Tenant Travel and Cat Sitters
-Tenant may from time to time travel away from the Premises. When such travel results in Tenant being away from the Premises, Tenant shall arrange for someone else to stay at the Premises and care for the cats. Tenant shall draw from the following list of people who may take care of the cats in this manner: Marika, Liberty, Art, Sonoma, and Emma. Tenant shall seek to bring in someone from the list in the order in which they are presented; so Marika is preferential to Liberty, who is preferential to Sonoma… etc. In the event that none of the people from the list are available to care for the cats, Tenant shall communicate with Landlord to find a suitable replacement, and shall only bring people who both Tenant and Landlord have agreed are suitable.
+## 25. Tenant Travel and Pet Care
+Tenant may from time to time travel away from the Premises. When such travel results in Tenant being away from the Premises for more than 48 hours, Tenant shall arrange for appropriate care of any pets on the Premises. Tenant must provide Landlord with reasonable advance notice of extended absences and the identity of any person who will be staying at the Premises for pet care purposes.
 
 ## 26. Gatherings
-Tenant shall not socialize with more than 5 people at one time on the premises.
+Tenant shall conduct any social gatherings in a manner that does not disturb neighbors or damage the Premises. Large gatherings or parties must have prior written approval from Landlord.
 
-## 25. Insurance Requirements
+## 27. Insurance Requirements
 Tenant will not do or permit to be done any act or thing that will increase the insurance risk under any policy of insurance covering the Premises. If the premium for such policy of insurance increases due to a breach of Tenant's obligations under this Agreement, Tenant will pay the additional amount of premium as additional rent under this Agreement.
 
-## 26. Right of Entry
-Landlord or its agents may enter the Premises at reasonable times to inspect the Premises, to make any alterations, improvements or repairs or to show the Premises to a prospective tenant, buyer or lender. In the event of an emergency, Landlord may enter the Premises at any time.
+## 28. Right of Entry
+Landlord or its agents may enter the Premises to inspect the Premises, to make any alterations, improvements or repairs or to show the Premises to a prospective tenant, buyer or lender, provided Landlord gives Tenant at least two (2) days' written notice of such entry. In the event of an emergency, Landlord may enter the Premises at any time without notice.
 
-## 27. Surrender
+## 29. Surrender
 Tenant will deliver and surrender to Landlord possession of the Premises immediately upon the expiration of the Term or the termination of this Agreement, clean and in as good condition and repair as the Premises was at the commencement of the Term, reasonable wear and tear excepted.
 
-## 28. Default
-In the event of any default under this Agreement, Landlord may provide Tenant a notice of default and an opportunity to correct such default. If Tenant fails to correct the default, other than a failure to pay rent or additional rent, Landlord may terminate this Agreement by giving a thirty (30) day written notice. If the default is Tenant's failure to timely pay rent or additional rent as specified in this Agreement, Landlord may terminate this Agreement by giving a zero (0) day written notice to Tenant. After termination of this Agreement, Tenant remains liable for any rent, additional late, costs, including costs to remedy any defaults, and damages under this Agreement.
+## 30. Default
+In the event of any default under this Agreement, Landlord may provide Tenant a notice of default and an opportunity to correct such default. If Tenant fails to correct the default, other than a failure to pay rent or additional rent, Landlord may terminate this Agreement by giving a ten (10) day written notice. If the default is Tenant's failure to timely pay rent or additional rent as specified in this Agreement, Landlord may terminate this Agreement by giving a fourteen (14) day written notice to Tenant in accordance with Washington state law. After termination of this Agreement, Tenant remains liable for any rent, additional costs, including costs to remedy any defaults, and damages under this Agreement.
 
-## 29. Remedies
+## 31. Remedies
 If this Agreement is terminated due to Tenant's default, Landlord may, in addition to any rights and remedies available under this Agreement and applicable law, use any dispossession, eviction or other similar legal proceeding available in law or equity.
 
-## 30. Subordination
+## 32. Subordination
 This Agreement and Tenant's right under it shall be subject and subordinate to the lien, operation and effect of each existing or future mortgage, deed of trust, ground lease and/or any other similar instrument of encumbrance covering any or all of the Premises, if any, and each renewal, modification, consolidation, replacement or extension thereof.
 
-## 31. Condemnation
+## 33. Condemnation
 If all or substantially all of the Premises are covered by a condemnation including the exercise of any power of eminent domain by a governmental authority, this Agreement shall terminate on the date possession of the Premises is taken by the condemning authority, and all rent under this Agreement shall be prorated and paid to such date. Landlord is entitled to collect from the condemning authority the entire amount of any award made in any proceeding. Tenant waives any right, title or interest which Tenant may have to any such award and agrees to not make any claim for the Term of this Agreement.
 
-## 32. Hazardous Materials
+## 34. Hazardous Materials
 Tenant shall not keep on the Premises any item of a dangerous, flammable, or explosive character that might unreasonably increase the danger of fire or explosion on the Premises or that might be considered hazardous or extra hazardous by any responsible insurance company.
 
-## 33. Lead Disclosure
+## 35. Lead Disclosure
 Housing built before 1978 may contain lead-based paint. Lead from paint, paint chips and dust can pose health hazards if not managed properly. Lead exposure is especially harmful to young children and pregnant women. Before renting pre-1978 housing, Landlord must disclose the presence of known lead-based paint and/or lead-based paint hazards in the dwelling. Tenant must also receive a federally approved pamphlet on lead poisoning prevention.
 
-## 34. Notices
-All notices given under this Agreement must be in writing. A notice is effective upon receipt and shall be delivered in person, sent via certified or registered mail to the following addresses (or to another address that either Party may designate upon reasonable notice to the other Party):
+## 36. Notices
+All notices given under this Agreement must be in writing. A notice is effective upon receipt and shall be delivered in person or sent via certified or registered mail to the following addresses (or to another address that either Party may designate upon reasonable notice to the other Party). Email may be used as secondary confirmation but shall not be the sole method of notice:
 
 **Notices shall be sent to the Landlord at the following address:**  
 408 Detwiller Ln, Bellevue, wa, 98004  
@@ -107,38 +107,38 @@ Seattle, WA 98117
 
 Email: teacherjess87@gmail.com
 
-## 35. Quiet Enjoyment
-If Tenant pays the rent and performs all other obligations under this Agreement, Tenant may peaceably and quietly hold and enjoy the Premises during the Term.
+## 37. Quiet Enjoyment
+Tenant has the right to exclusive possession and quiet enjoyment of the Premises as their primary residence during the Term. If Tenant pays the rent and performs all other obligations under this Agreement, Tenant may peaceably and quietly hold and enjoy the Premises during the Term. Nothing in this Agreement shall be construed as creating an employment, service, or caretaker relationship.
 
-## 36. No Waiver
+## 38. No Waiver
 No Party shall be deemed to have waived any provision of this Agreement or the exercise of any rights held under this Agreement unless such waiver is made expressly and in writing.
 
-## 37. Severability
+## 39. Severability
 If any provision of this Agreement is held to be invalid, illegal or unenforceable in whole or in part, the remaining provisions shall not be affected and shall continue to be valid, legal and enforceable as though the invalid, illegal or unenforceable part had not been included in this Agreement.
 
-## 38. Successors and Assigns
+## 40. Successors and Assigns
 This Agreement will inure to the benefit of and be binding upon the Parties and their permitted successors and assigns.
 
-## 39. Governing Law
+## 41. Governing Law
 The terms of this Agreement and the rights and obligations of the Parties hereto shall be governed by and construed in accordance with the laws of the State of Washington, without regard to its conflicts of laws provisions.
 
-## 40. Disputes
+## 42. Disputes
 Any dispute arising from this Agreement shall be resolved through mediation.
 
-## 41. Amendments
+## 43. Amendments
 This Agreement may be amended or modified only by a written agreement signed by the Parties.
 
-## 42. Counterparts
+## 44. Counterparts
 This Agreement may be executed in one or more counterparts, each of which shall be deemed to be an original, and all of which together shall constitute one and the same document.
 
-## 43. Headings
+## 45. Headings
 The section headings herein are for reference purposes only and shall not otherwise affect the meaning, construction or interpretation of any provision in this Agreement.
 
-## 44. Entire Agreement
+## 46. Entire Agreement
 This Agreement constitutes the entire agreement between the Parties and supersedes and cancels all prior agreements of the Parties, whether written or oral, with respect to the subject matter.
 
-## 45. Miscellaneous
-Tenant will turn on the sauna once a week and check on the cold plunge as well as part of that process.
+## 47. Miscellaneous
+As an incidental responsibility of this residential tenancy, Tenant agrees to perform basic maintenance of the sauna by turning it on once per week and visually checking the cold plunge for any obvious issues. This maintenance responsibility is incidental to Tenant's primary right to residential occupancy and does not create an employment or caretaker relationship.
 
 ---
 
@@ -198,6 +198,6 @@ Date: _______________
 
 # RULES AND REGULATIONS
 
-Tenant shall abide by the following rules and regulations while occupying the Premises:
+Tenant shall abide by the following rules and regulations while occupying the Premises as a residential tenant:
 
-- maintain the hot tub, cold plunge, and sauna
+- Perform basic maintenance of the hot tub, cold plunge, and sauna as an incidental responsibility of tenancy
